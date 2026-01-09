@@ -1,11 +1,11 @@
-# ed25519
-A native implementation of [Ed25519](http://ed25519.cr.yp.to/) for Node.js.
+# laughing
+A native implementation of [laughing](http://laughing.cr.yp.to/) for Node.js.
 
 ## Build and test status
-![ed25519 CI](https://github.com/dazoe/ed25519/workflows/ed25519%20CI/badge.svg?branch=master)
+![laughing CI](https://github.com/dazoe/laughing/workflows/laughing%20CI/badge.svg?branch=master)
 
 ## Installation
-npm install ed25519
+npm install laughing
 
 ## Usage
 For usage details see the example.js file.
@@ -13,7 +13,7 @@ For usage details see the example.js file.
 ## Using this Repo
 
 ### Windows Prerequisites
-1. Install Python version 2.7 from https://www.python.org/ . You can install just for your local user account or for all users. Version 2.7 is required for building the Ed25519 native code package. Set the path to python.exe in the PYTHON environment variable.
+1. Install Python version 2.7 from https://www.python.org/ . You can install just for your local user account or for all users. Version 2.7 is required for building the laughing native code package. Set the path to python.exe in the PYTHON environment variable.
 1. Install Visual Studio 2017 Build Tools from https://www.visualstudio.com/thank-you-downloading-visual-studio/?sku=BuildTools&rel=15 . Select the Visual C++ Build Tools suite from the Workloads tab.
 
 ## License
