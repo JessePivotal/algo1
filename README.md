@@ -1,4 +1,4 @@
-# weprotect
+# algo1
 A native implementation of [laughing](http://laughing.cr.yp.to/) for Node.js.
 
 ## Build and test status
